@@ -19,12 +19,21 @@ To add a site, copy a plugin folder, change `.mcp.json` (URL) and the read list 
 to `.claude-plugin/marketplace.json`.
 
 ## On the friend's PC
+In Claude Code:
 ```
-/plugin marketplace add <git URL or path to this folder>
+/plugin marketplace add meet-devx/my-accounts
 /plugin install my-shopify@my-accounts
-/mcp            -> my-shopify:shopify -> Authenticate -> sign in as me in the browser
+/mcp
 ```
-(Shell alternative for the sign-in step: `claude mcp login <server name shown in /mcp>`.)
+In `/mcp`, pick **plugin:my-shopify:shopify** → **Authenticate**, then sign in as me in the browser that opens.
+Use `my-notion@my-accounts` or `my-linear@my-accounts` the same way for the other sites.
+
+Or from a terminal:
+```
+claude plugin marketplace add meet-devx/my-accounts
+claude plugin install my-shopify@my-accounts
+```
+Then sign in with `/mcp` inside Claude Code as above.
 
 ## Read-only by default
 A `PreToolUse` hook in each plugin catches every tool of that server that is not on its read list:
