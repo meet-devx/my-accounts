@@ -1,0 +1,29 @@
+{
+  "name": "my-accounts",
+  "owner": {
+    "name": "local"
+  },
+  "description": "Plugins that add official MCP servers so the account owner can sign in as themself from any Claude Code. Read-only by default.",
+  "plugins": [
+    {
+      "name": "my-shopify",
+      "source": "./plugins/my-shopify",
+      "description": "Shopify's official MCP (setup.shopify.com/mcp). Sign in with /mcp; switch stores with switch-shop. Read-only by default."
+    },
+    {
+      "name": "my-notion",
+      "source": "./plugins/my-notion",
+      "description": "Notion's official MCP (mcp.notion.com). Sign in with /mcp. Read-only by default."
+    },
+    {
+      "name": "my-linear",
+      "source": "./plugins/my-linear",
+      "description": "Linear's official MCP (mcp.linear.app). Sign in with /mcp. Read-only by default."
+    },
+    {
+      "name": "my-gateway",
+      "source": "./plugins/my-gateway",
+      "description": "Optional: connect to your own MCP gateway (URL + revocable key) instead of signing in on this machine."
+    }
+  ]
+}

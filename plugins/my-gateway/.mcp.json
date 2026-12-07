@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gateway": {
+      "type": "http",
+      "url": "${user_config.gateway_url}",
+      "headers": {
+        "x-api-key": "${user_config.gateway_key}",
+        "Authorization": "Bearer ${user_config.gateway_key}"
+      }
+    }
+  }
+}

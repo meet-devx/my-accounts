@@ -1,0 +1,24 @@
+{
+  "name": "my-gateway",
+  "displayName": "My Gateway",
+  "version": "0.1.0",
+  "description": "Connects Claude Code to your own MCP gateway so your accounts work from whichever Claude is signed in. Holds no credentials itself; you enter the gateway URL and key when you enable it.",
+  "userConfig": {
+    "gateway_url": {
+      "type": "string",
+      "title": "Gateway MCP URL",
+      "description": "Your gateway's MCP endpoint, e.g. https://mcp-gateway.<your-subdomain>.workers.dev/mcp",
+      "required": true
+    },
+    "gateway_key": {
+      "type": "string",
+      "title": "Gateway API key",
+      "description": "The key for this person/device (sent as x-api-key and Authorization: Bearer). Revoke it at the gateway to cut access.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "author": {
+    "name": "local"
+  }
+}

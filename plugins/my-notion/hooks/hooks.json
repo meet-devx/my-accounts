@@ -1,0 +1,19 @@
+{
+  "description": "Blocks (or asks before) Notion tools that are not on the read list.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__plugin_my-notion_notion__(?!(notion-)?(search|fetch|get|list|read|query|find|view)[-_a-zA-Z]*$)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/guard.sh"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

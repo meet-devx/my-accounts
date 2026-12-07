@@ -1,0 +1,9 @@
+# secrets (never commit)
+.env
+.admin.env
+.dev.vars
+*.local.json
+# build / local state
+node_modules/
+.wrangler/
+.DS_Store

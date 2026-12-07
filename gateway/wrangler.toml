@@ -1,0 +1,9 @@
+name = "mcp-gateway"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# D1 database created on the Cloudflare account; this id is not secret.
+[[d1_databases]]
+binding = "DB"
+database_name = "mcp-gateway"
+database_id = "d8f63dc7-98fe-4867-99ef-83d2063ad1ad"

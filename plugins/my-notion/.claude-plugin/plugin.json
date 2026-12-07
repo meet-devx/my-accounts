@@ -1,0 +1,18 @@
+{
+  "name": "my-notion",
+  "displayName": "My Notion",
+  "version": "0.1.0",
+  "description": "Adds Notion's official MCP server. Sign in once with /mcp as the account owner. Read-only unless \"allow_writes\" is turned on.",
+  "userConfig": {
+    "allow_writes": {
+      "type": "boolean",
+      "title": "Allow write actions",
+      "description": "Off (default): Notion tools that change data are blocked. On: each write asks for confirmation first.",
+      "default": false,
+      "required": false
+    }
+  },
+  "author": {
+    "name": "local"
+  }
+}

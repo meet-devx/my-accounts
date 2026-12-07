@@ -1,0 +1,19 @@
+{
+  "description": "Blocks (or asks before) Shopify tools that are not on the read list.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__plugin_my-shopify_shopify__(?!(store_info|graphql_query|graphql_schema|search_docs_chunks|use_skill|switch-shop|get_uploaded_files|get-digital-product|theme_screenshot|find-sample-product|find-mock-shop-catalogs|search-collective-product-candidates|show-collective-products)$)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/guard.sh"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

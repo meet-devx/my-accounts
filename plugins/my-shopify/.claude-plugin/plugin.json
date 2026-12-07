@@ -1,0 +1,18 @@
+{
+  "name": "my-shopify",
+  "displayName": "My Shopify",
+  "version": "0.1.0",
+  "description": "Adds Shopify's official MCP server. Sign in once with /mcp as the account owner. Read-only unless \"allow_writes\" is turned on.",
+  "userConfig": {
+    "allow_writes": {
+      "type": "boolean",
+      "title": "Allow write actions",
+      "description": "Off (default): Shopify tools that change data are blocked. On: each write asks for confirmation first.",
+      "default": false,
+      "required": false
+    }
+  },
+  "author": {
+    "name": "local"
+  }
+}
